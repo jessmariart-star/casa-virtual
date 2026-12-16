@@ -1,12 +1,9 @@
 # 👨‍🚒 Herói das Chamas
 
-Mini jogo em que um bombeiro procura uma pessoa em uma casa em chamas.
-
-🔗 **Acesse:** https://jessmariart-star.github.io/casa-virtual/
+Mini jogo feito somente com HTML. Você é um bombeiro e precisa encontrar o cômodo onde há uma pessoa.
 
 ## Funcionalidades
-- Navegação entre os cômodos por links
-- Mensagem de vitória ao encontrar a pessoa
+Navegação entre os cômodos por links, com mensagem de vitória.
 
 ## Tecnologias
 HTML
